@@ -15,7 +15,6 @@ Requires:       ilia
 Requires:       /usr/bin/uuidgen
 Requires:       dconf
 Requires:       glib2
-Recommends:     gnome-terminal
 
 %description
 This package includes scripts and configuration to provide help for
@@ -36,5 +35,5 @@ first time users.
 /usr/bin/regolith-ftue
 
 %changelog
-* Fri Nov 20 2026 Joseph Moon <joemoonmeta@meta.com> - 2.2.4-1
+* Wed Dec 02 2026 Joseph Moon <joemoonmeta@meta.com> - 2.2.4-1
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
