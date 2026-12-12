@@ -8,11 +8,9 @@ Homepage: https://github.com/regolith-linux/regolith-ftue
 
 Package: regolith-ftue
 Architecture: any
-Depends: ${misc:Depends},  
-  ilia,
-  uuid-runtime,
-  dconf-cli,
-  libglib2.0-bin
+Depends: ${misc:Depends},
+  ilia
+Breaks: regolith-look-default-loader (<< 0.9.1~)
 Conflicts: regolith-conky-config
 Replaces: regolith-conky-config
 Description: Regolith first time user experience
