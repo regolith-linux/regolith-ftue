@@ -20,11 +20,17 @@ if [ ! -f "$UPDATE_FLAG_PATH" ]; then
     fi
 
     if [ -f "$STYLESHEET" ]; then
-        ilia -p keybindings -a -t "$STYLESHEET" &
+        ilia -p keybindings -a -t "$STYLESHEET"
     else
-        ilia -p keybindings -a &
+        ilia -p keybindings -a
     fi
+    ILIA_STATUS=$?
 
-    mkdir -p "$UPDATE_FLAG_DIR"
-    touch "$UPDATE_FLAG_PATH"
+    # ilia exits non-zero when it gives up before showing the help, for
+    # example when it cannot grab the keyboard. Record the flag only once the
+    # help has been shown, so a failed start is tried again at the next login.
+    if [ "$ILIA_STATUS" -eq 0 ]; then
+        mkdir -p "$UPDATE_FLAG_DIR"
+        touch "$UPDATE_FLAG_PATH"
+    fi
 fi
