@@ -31,8 +31,6 @@ check:
 install-regolith-ftue:
 	$(INSTALL) -d "$(DESTDIR)/usr/bin"
 	$(CP) regolith-ftue "$(DESTDIR)/usr/bin/"
-	$(INSTALL) -d "$(DESTDIR)/usr/share/regolith-ftue"
-	$(CP) regolith-init-term-profile "$(DESTDIR)/usr/share/regolith-ftue/"
 	@$(MAKE) -f fedora/Makefile post-install
 
 .PHONY: install post-install
