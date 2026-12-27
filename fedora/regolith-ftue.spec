@@ -12,9 +12,7 @@ BuildArch:      noarch
 BuildRequires:  make
 
 Requires:       ilia
-Requires:       /usr/bin/uuidgen
-Requires:       dconf
-Requires:       glib2
+Conflicts:      regolith-look-default-loader < 0.9.1~
 
 %description
 This package includes scripts and configuration to provide help for
@@ -31,9 +29,8 @@ first time users.
 %make_install -f fedora/Makefile PREFIX=%{_prefix} LIBDIR=%{_libdir} SYSCONFDIR=%{_sysconfdir}
 
 %files
-/usr/share/regolith-ftue
 /usr/bin/regolith-ftue
 
 %changelog
-* Wed Dec 02 2026 Joseph Moon <joemoonmeta@meta.com> - 2.2.4-1
+* Wed Dec 23 2026 Joseph Moon <joemoonmeta@meta.com> - 2.2.4-1
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
