@@ -1,3 +1,23 @@
+regolith-ftue (2.2.5) focal; urgency=medium
+
+  [ Carlos Fernandez Sanz ]
+  * fix(debian): stop recommending gnome-terminal
+
+  [ Joseph Moon ]
+  * fedora: add generated Makefile with DESTDIR-aware install targets
+  * fedora: add generated RPM spec and COPR build entry point
+  * fedora: build with Packit (PR checks, unstable on push, testing on release)
+
+  [ Carlos Fernandez ]
+  * fedora: regenerate packaging from debian/ at upstream main 726ea17
+
+  [ rego-port-bot ]
+  * refactor: leave the GNOME Terminal profile to the look loader
+  * fedora: regenerate packaging after the term profile move
+  * fix: record the first-login flag only once the help was shown
+
+ -- Regolith Linux <regolith.linux@gmail.com>  Wed, 30 Dec 2026 08:39:31 -0800
+
 regolith-ftue (2.2.4) focal; urgency=medium
 
   [ rego-port-bot ]
